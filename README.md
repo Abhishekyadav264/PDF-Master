@@ -106,14 +106,6 @@ The application focuses on speed, ease of use, and accessibility, making documen
 
 ---
 
-## 📬 Connect
-
-- GitHub: https://github.com/Abhishekyadav264  
-- LinkedIn: https://www.linkedin.com/in/abhishek-yadav264/  
-- Twitter: https://x.com/ABHISHEKYada264  
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License.
